@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['loan', 'lend'],
     description: 'Borrow money from another user or lend money to them',
     usage: '{prefix}borrow [@mention] [amount]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'PUBLIC',
     cooldown: 10,
