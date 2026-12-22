@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['b'],
     description: 'Ban a user or thread from using the bot',
     usage: '{prefix}ban [user/thread] [ID/@mention] [reason]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'ADMIN',
     cooldown: 5,
