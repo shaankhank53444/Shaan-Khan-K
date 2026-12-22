@@ -37,7 +37,7 @@ module.exports = {
     aliases: ['ad', 'autodl', 'download'],
     description: 'Auto-detects video URLs or manually download with command',
     usage: '{prefix}autodownload [on/off/URL]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: false, // Can work without prefix for auto-detection
     permission: 'PUBLIC',
     cooldown: 0,
