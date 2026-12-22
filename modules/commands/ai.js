@@ -28,7 +28,7 @@ module.exports = {
     aliases: ["ask", "chat"],
     description: "Talk to bot (powered by Priyansh AI)",
     usage: "{prefix}ai <your message>",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     hasPrefix: false,
     permission: 'PUBLIC',
     cooldown: 5,
