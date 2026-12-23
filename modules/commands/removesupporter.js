@@ -13,7 +13,7 @@ module.exports = {
     name: 'removesupporter',
     aliases: ['supporterremove'],
     version: '1.0.0',
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: 'ADMIN',
     description: 'Removes a user from the supporter list',
     usage: '{prefix}removesupporter [userID] or {prefix}removesupporter @mention',
