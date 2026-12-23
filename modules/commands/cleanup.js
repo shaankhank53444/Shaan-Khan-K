@@ -10,7 +10,7 @@ module.exports = {
         aliases: ['cleandb', 'dbclean'],
         description: 'Clean up dead threads from database where bot is not a member',
         usage: '{prefix}cleanup',
-        credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+        credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
         hasPrefix: true,
         permission: 'OWNER',
         cooldown: 60,
