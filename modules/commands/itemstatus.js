@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['activeitems', 'buffs', 'boosts'],
     description: 'Check the status of all active items in your inventory',
     usage: '{prefix}itemstatus [mention]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     category: 'ECONOMY',
     hasPrefix: true,
     permission: 'PUBLIC',
