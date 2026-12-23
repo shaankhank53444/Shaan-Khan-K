@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['invstats', 'itemstats', 'inventoryvalue'],
     description: 'View statistics about your inventory',
     usage: '{prefix}inventorystats [mention]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     category: 'ECONOMY',
     hasPrefix: true,
     permission: 'PUBLIC',
