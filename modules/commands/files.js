@@ -7,7 +7,7 @@ module.exports = {
     aliases: ['listfiles', 'cmdfiles'],
     description: 'Lists all files in the commands folder with indexing',
     usage: '{prefix}files [noprefix]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'ADMIN',
     cooldown: 10,
