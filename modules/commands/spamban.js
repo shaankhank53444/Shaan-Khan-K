@@ -12,7 +12,7 @@ module.exports = {
     aliases: ["spam", "antispan"],
     description: "Manage spam detection and auto-banning",
     usages: "{prefix}spamban <on/off/status/reset>",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: 'ADMIN',
     hasPrefix: true,
     permission: "ADMIN",
