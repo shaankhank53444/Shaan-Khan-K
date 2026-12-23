@@ -12,7 +12,7 @@ module.exports = {
     version: '1.0.0',
     description: 'Controls NSFW content feature for threads',
     usage: '{prefix}nsfw [on|off] or {prefix}nsfw [threadID] [on|off]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'ADMIN',
     cooldown: 5,
