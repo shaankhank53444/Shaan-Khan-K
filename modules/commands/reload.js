@@ -10,7 +10,7 @@ module.exports = {
     name: 'reload',
     aliases: ['refresh'],
     version: '1.0.0',
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     description: 'Reloads a specific command without restarting the bot',
     usage: '{prefix}reload <command_name>',
     cooldown: 5,
