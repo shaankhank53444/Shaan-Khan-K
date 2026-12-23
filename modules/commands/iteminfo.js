@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['item', 'checkitem', 'itemdetails'],
     description: 'Get detailed information about an item',
     usage: '{prefix}iteminfo [item_id]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     category: 'ECONOMY',
     hasPrefix: true,
     permission: 'PUBLIC',
