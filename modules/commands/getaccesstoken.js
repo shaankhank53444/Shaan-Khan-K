@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['accesstoken', 'token'],
     description: 'Get the current Facebook access token',
     usage: '{prefix}getaccesstoken',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'OWNER',
     cooldown: 10,
