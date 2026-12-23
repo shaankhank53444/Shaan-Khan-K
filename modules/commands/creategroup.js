@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['newgroup', 'startgroup'],
     description: 'Create a new group with specified users and optional title',
     usage: '{prefix}creategroup <user1,user2,...> [group title]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'ADMIN',
     cooldown: 10,
