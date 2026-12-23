@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['combine', 'mergeitems', 'fuseitems'],
     description: 'Combine multiple items of the same type to extend duration',
     usage: '{prefix}combineitems [item_id]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'PUBLIC',
     cooldown: 10,
