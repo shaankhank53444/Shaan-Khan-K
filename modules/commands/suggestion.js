@@ -30,7 +30,7 @@ module.exports = {
         name: 'suggestion',
         description: 'Provides suggestions for mistyped commands',
         usage: '',
-        credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+        credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
         hasPrefix: true, // Only trigger if a prefix is used
         category: 'SYSTEM',
         permission: 'PUBLIC',
