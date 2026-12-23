@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['story', 'createstory'],
     description: 'Create stories, react to stories, reply to stories',
     usage: '{prefix}fbstory <create/react/reply> <text/storyID> [message]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'ADMIN',
     cooldown: 15,
