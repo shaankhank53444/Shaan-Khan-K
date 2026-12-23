@@ -9,7 +9,7 @@ module.exports = {
     aliases: ["monitor", "uptimemonitor"],
     description: "Displays information about the bot's uptime monitoring system",
     usages: "{prefix}uptime-monitor",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     hasPrefix: true,
     permission: "PUBLIC",
     cooldowns: 5
