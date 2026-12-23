@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['friend', 'friendrequest'],
     description: 'Manage Facebook friend requests and suggestions',
     usage: '{prefix}fbfriend <requests/accept/list/suggest/send> [userID]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'ADMIN',
     cooldown: 10,
