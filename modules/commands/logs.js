@@ -39,7 +39,7 @@ module.exports = {
     name: "logs",
     description: "Manage and display colorful logs",
     usages: "{prefix}logs <on/off>",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: 'ADMIN',
     hasPrefix: true,
     permission: "ADMIN",
