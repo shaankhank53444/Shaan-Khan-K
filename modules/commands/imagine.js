@@ -8,7 +8,7 @@ module.exports = {
     aliases: ["imgine", "generate"],
     description: "Generate AI images using Pollinations model",
     usage: "{prefix}imagine3 <prompt>",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: "AI",
     hasPrefix: true,
     permission: 'PUBLIC',
