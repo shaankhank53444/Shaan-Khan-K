@@ -11,7 +11,7 @@ module.exports = {
         aliases: ['tr', 'trans'],
         description: 'Translate a message to any language',
         usage: '{prefix}translate <language_code>\\nReply to a message to translate it',
-        credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+        credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
         hasPrefix: true,
         permission: 'PUBLIC',
         cooldown: 3,
