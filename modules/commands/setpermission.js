@@ -13,7 +13,7 @@ module.exports = {
     name: 'setpermission',
     aliases: ['changepermission', 'cmdperm'],
     version: '1.0.0',
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: 'ADMIN',
     description: 'Changes the permission level of a command',
     usage: '{prefix}setpermission [command_name] [permission_level]',
