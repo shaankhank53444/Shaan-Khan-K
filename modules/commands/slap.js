@@ -13,7 +13,7 @@ module.exports = {
     aliases: ['hit', 'punch'],
     description: 'Slap another user with a gender-based GIF',
     usage: '{prefix}slap [@mention]\n\n👩 Female users: Girl slaps boy\n👨 Male users: Boy slaps girl',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'PUBLIC',
     cooldown: 5,
