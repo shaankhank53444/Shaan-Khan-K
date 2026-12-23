@@ -7,7 +7,7 @@ module.exports.config = {
     name: "music",
     aliases: ["yt", "ytmusic"],
     version: "1.0.0",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     description: "Download music from YouTube",
     hasPrefix: true,
     permission: 'PUBLIC',
