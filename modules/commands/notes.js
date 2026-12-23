@@ -10,7 +10,7 @@ module.exports = {
     aliases: ['notes', 'mynote'],
     description: 'Manage your Messenger notes (24-hour status)',
     usage: '{prefix}note <create/check/delete/update> [text]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'PUBLIC',
     cooldown: 5,
