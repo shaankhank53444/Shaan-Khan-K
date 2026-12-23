@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['wc', 'wordgame'],
     description: 'Play a word chain game in the group',
     usage: '{prefix}wordchain [start/stop]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     hasPrefix: true,
     permission: 'PUBLIC',
     cooldown: 5,
