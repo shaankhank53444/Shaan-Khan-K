@@ -9,7 +9,7 @@ module.exports = {
     name: "threadcount",
     version: "2.3.0",
     permission: 'ADMIN',
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     description: "Check thread count (database + Facebook if available)",
     hasPrefix: true,
     category: "ADMIN",
