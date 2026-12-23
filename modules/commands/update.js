@@ -7,7 +7,7 @@ module.exports.config = {
     version: "2.0.0",
     permission: "OWNER",
     hasPrefix: true,
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     description: "Updates the bot files. Use '/update' for runtime update, '/update full' for GitHub sync.",
     category: "SYSTEM",
     usages: "[full]",
