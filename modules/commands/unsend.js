@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['delete'],
     description: 'Unsends a bot message when replied to',
     usage: '{prefix}unsend (reply to a bot message)',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     category: 'ADMIN',
     hasPrefix: true,
     permission: 'PUBLIC',
