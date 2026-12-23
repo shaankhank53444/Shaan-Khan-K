@@ -9,7 +9,7 @@ module.exports = {
     aliases: ['exit', 'leavegroup'],
     description: 'Makes the bot leave the current group or a specified group by thread ID',
     usage: '{prefix}leave or {prefix}leave [threadID]',
-    credit: '𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭',
+    credit: '𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵',
     category: 'ADMIN',
     hasPrefix: true,
     permission: 'ADMIN',
