@@ -8,7 +8,7 @@ module.exports = {
     aliases: ["codeedit", "codemanage"],
     description: "View, edit, create, delete, or rename code files",
     usage: "{prefix}code [view|edit|create|delete|rename] [file_path] [new_code or new_file_name]",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     hasPrefix: true,
     permission: "ADMIN",
     cooldown: 3,
