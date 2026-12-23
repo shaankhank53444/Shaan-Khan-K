@@ -9,7 +9,7 @@ module.exports = {
     aliases: ["serverconfig", "configserver", "webconfig"],
     description: "Configure the bot's web server settings including enabling/disabling, port, and uptime monitoring",
     usages: "{prefix}server-config [option] [value]",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: 'CONFIG',
     hasPrefix: true,
     permission: "OWNER",
