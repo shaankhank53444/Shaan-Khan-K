@@ -7,7 +7,7 @@ module.exports = {
     hasPrefix: true,
     description: "Participate in a quiz and answer the question.",
     usage: "{prefix}quiz",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     permission: "PUBLIC",
     cooldown: 5,
     category: "FUN"
