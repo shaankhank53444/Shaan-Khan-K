@@ -9,7 +9,7 @@ module.exports = {
     aliases: ["status"],
     description: "Displays server status and preview URL if available",
     usages: "{prefix}server",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: 'SERVER',
     hasPrefix: true,
     permission: "PUBLIC",
