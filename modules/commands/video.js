@@ -7,7 +7,7 @@ module.exports.config = {
     name: "video",
     aliases: ["ytvideo"],
     version: "1.0.0",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     hasPrefix: true,
     permission: 'PUBLIC',
     description: "Download video from YouTube",
