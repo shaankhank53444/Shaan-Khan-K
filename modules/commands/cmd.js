@@ -10,7 +10,7 @@ module.exports = {
     name: 'cmd',
     aliases: ['command', 'commands'],
     version: '1.0.0',
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     description: 'Manage commands - reload, disable, enable',
     usage: '{prefix}cmd <action> <command_name>',
     hasPrefix: true,
