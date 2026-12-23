@@ -13,7 +13,7 @@ module.exports = {
     aliases: ["grp"],
     description: "Manage group settings (name, emoji, image)",
     usages: "{prefix}group <name/emoji/image> <value>",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "𝑺𝑯𝑨𝑨𝑵 𝑲𝑯𝑨𝑵",
     category: 'ADMIN',
     hasPrefix: true,
     permission: "ADMIN",
